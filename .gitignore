@@ -1,6 +1,4 @@
 # Env & secrets
-.env
-.env.local
 .env.*.local
 
 # Binaries
@@ -17,9 +15,14 @@ uploads/
 
 # IDE / OS
 .idea/
-.vscode/
 .DS_Store
 Thumbs.db
 
 # Go
 vendor/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
